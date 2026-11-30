@@ -42,6 +42,7 @@ Newest first. Every role uses the same format: **title, organisation, dates**, t
 - Worked with product and delivery teams to deploy reliable ML pipelines and remove delivery bottlenecks.
 - Built out a research operations function to support the research team with tooling, data pipelines and automate the research workflow.
 - Contributed to the Vodacom Responsible AI Guidelines working with executives and research teams.
+
 ---
 
 ## Founder and Principal AI/ML Advisor, Axiom Research Lab
@@ -70,7 +71,7 @@ Newest first. Every role uses the same format: **title, organisation, dates**, t
 **2021 – 2022**
 
 - Engineered ML optimisation models for live industrial mining workflows, focusing on resource allocation, scheduling and operational efficiency.
-- Learned Azure on the job to build data engineering pipelines, and deployed the companies first end-to-end analytics solution. 
+- Learned Azure on the job to build data engineering pipelines, and deployed the companies first end-to-end analytics solution.
 - Lead the safety metrics tracking, and evaluations for mining accounts. Reported findings and recommended improvements to stakeholders.
 
 ---
@@ -93,7 +94,7 @@ Newest first. Every role uses the same format: **title, organisation, dates**, t
 
 ---
 
-## Art and Culture Photographer, University of Pretoria *Perdeby*
+## Art and Culture Photographer, University of Pretoria _Perdeby_
 
 - Photographed local entertainment events and assisted with print media distribution.
 

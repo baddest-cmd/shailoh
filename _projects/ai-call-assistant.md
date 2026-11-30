@@ -8,14 +8,14 @@ category: work
 
 ## At a glance
 
-| | |
-|---|---|
-| **Role** | Lead researcher: discovery, build-or-buy review, pilot testing, and testing the LLM summaries with each team |
-| **Organisation** | Toptal. Research from 2023; LLM build in late 2023 to early 2024 |
-| **Team** | Platform squad designer, client squad designer, communications product manager, core staff tools product manager, engineering |
-| **Users** | Internal Sales Representatives (ISRs), Matchers, Account Managers |
-| **Technology** | OpenAI API, summarising calls, emails and documents |
-| **Result** | **80%+ adoption** before production handoff |
+|                  |                                                                                                                               |
+| ---------------- | ----------------------------------------------------------------------------------------------------------------------------- |
+| **Role**         | Lead researcher: discovery, build-or-buy review, pilot testing, and testing the LLM summaries with each team                  |
+| **Organisation** | Toptal. Research from 2023; LLM build in late 2023 to early 2024                                                              |
+| **Team**         | Platform squad designer, client squad designer, communications product manager, core staff tools product manager, engineering |
+| **Users**        | Internal Sales Representatives (ISRs), Matchers, Account Managers                                                             |
+| **Technology**   | OpenAI API, summarising calls, emails and documents                                                                           |
+| **Result**       | **80%+ adoption** before production handoff                                                                                   |
 
 **Key results**
 
@@ -32,10 +32,10 @@ Ops teams had to collect a lot of client information by hand before every call. 
 
 Looking at the whole call journey showed problems at every stage:
 
-| Before the call | During the call | After the call |
-|---|---|---|
-| Preparation was insufficient and inconsistent | Call scripts were static, not detailed or personal | Little feedback was collected |
-| Preparation took a long time | Scripts were not connected to the platform, Salesforce or Topcall | No action items or follow-up tasks |
+| Before the call                               | During the call                                                   | After the call                     |
+| --------------------------------------------- | ----------------------------------------------------------------- | ---------------------------------- |
+| Preparation was insufficient and inconsistent | Call scripts were static, not detailed or personal                | Little feedback was collected      |
+| Preparation took a long time                  | Scripts were not connected to the platform, Salesforce or Topcall | No action items or follow-up tasks |
 
 <figure>
 <img src="{{ '/assets/img/call-assistant-pain-points.png' | relative_url }}" alt="Three stages of a client call, with the problems found at each stage" style="max-width:100%;">
@@ -54,14 +54,14 @@ The question: **can we give each person the right information about a client, in
 
 ## 3. Method
 
-| Step | Method | What it told us |
-|---|---|---|
-| 1 | **Competitor analysis** | Whether an existing product could do the job, and which features to build or leave out. |
-| 2 | **Call review (18 sales calls)** | What information clients already had, how they felt about the value of working with us, and where clarity and confidence were missing. Calls covered small and medium businesses and enterprises. |
-| 3 | **User interviews** | The motivations, pain points and needs of the ops teams, mapped across the pre-call, during-call and post-call stages. |
-| 4 | **Affinity mapping** | Patterns across the interviews, grouped into takeaways and opportunities. |
-| 5 | **Usability testing** | Early designs were tested to check assumptions held by designers and stakeholders. |
-| 6 | **Summary testing** | The LLM summaries were tested with each team, to see if they were useful for that role. |
+| Step | Method                           | What it told us                                                                                                                                                                                   |
+| ---- | -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1    | **Competitor analysis**          | Whether an existing product could do the job, and which features to build or leave out.                                                                                                           |
+| 2    | **Call review (18 sales calls)** | What information clients already had, how they felt about the value of working with us, and where clarity and confidence were missing. Calls covered small and medium businesses and enterprises. |
+| 3    | **User interviews**              | The motivations, pain points and needs of the ops teams, mapped across the pre-call, during-call and post-call stages.                                                                            |
+| 4    | **Affinity mapping**             | Patterns across the interviews, grouped into takeaways and opportunities.                                                                                                                         |
+| 5    | **Usability testing**            | Early designs were tested to check assumptions held by designers and stakeholders.                                                                                                                |
+| 6    | **Summary testing**              | The LLM summaries were tested with each team, to see if they were useful for that role.                                                                                                           |
 
 <figure>
 <img src="{{ '/assets/img/call-assistant-competitor-read-ai.png' | relative_url }}" alt="Competitor analysis of Read AI, a meeting analysis product" style="max-width:100%;">
@@ -103,11 +103,11 @@ The MVP used an LLM through the OpenAI API to turn calls, emails and documents i
 
 **One client, three teams**
 
-| Team | What the tool gave them |
-|---|---|
-| **ISR** | A summary of the first sales call |
-| **Matcher** | The sales call summary, plus the client's requirements |
-| **Account Manager** | The full client history, so nothing is asked twice |
+| Team                | What the tool gave them                                |
+| ------------------- | ------------------------------------------------------ |
+| **ISR**             | A summary of the first sales call                      |
+| **Matcher**         | The sales call summary, plus the client's requirements |
+| **Account Manager** | The full client history, so nothing is asked twice     |
 
 ## 4. Result
 
@@ -124,10 +124,10 @@ The MVP used an LLM through the OpenAI API to turn calls, emails and documents i
 
 **Business measures we tracked, and saw improve**
 
-| Team | Measure |
-|---|---|
-| Inbound sales | Sales call to job posted |
-| Matching | Matching call to talent hire |
+| Team               | Measure                                 |
+| ------------------ | --------------------------------------- |
+| Inbound sales      | Sales call to job posted                |
+| Matching           | Matching call to talent hire            |
 | Account management | Number of active engagements per client |
 
 ## 5. What I learned and what is still open

@@ -8,12 +8,12 @@ category: research
 
 ## At a glance
 
-| | |
-|---|---|
-| **Role** | Sole researcher and engineer: corpus, experiments, analysis, tooling, write-up |
-| **When** | October 2026 |
-| **Models** | Gemma 4 12B and Gemma 4 31B (instruction-tuned) |
-| **Submitted to** | Gemma 4 Developer Agent Paper, Kaggle 2026 |
+|                    |                                                                                                                                                                   |
+| ------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Role**           | Sole researcher and engineer: corpus, experiments, analysis, tooling, write-up                                                                                    |
+| **When**           | October 2026                                                                                                                                                      |
+| **Models**         | Gemma 4 12B and Gemma 4 31B (instruction-tuned)                                                                                                                   |
+| **Submitted to**   | Gemma 4 Developer Agent Paper, Kaggle 2026                                                                                                                        |
 | **Code and paper** | [Repository](https://github.com/baddest-cmd/gemma-clean-code) · [Full write-up](https://github.com/baddest-cmd/gemma-clean-code/blob/main/docs/GemmaCleanCode.md) |
 
 **Key results**
@@ -58,12 +58,12 @@ I did all of the work myself:
 
 **The checks against fooling myself**
 
-| Risk | What I did about it |
-|---|---|
+| Risk                                               | What I did about it                                                                                                     |
+| -------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------- |
 | Choosing neurons and scoring them on the same data | A discovery half (30 pairs per category) picks neurons. A separate test half (30 other pairs per category) scores them. |
-| A neuron that only reacts to a word | Near-miss controls put the keyword in names, strings and comments. |
-| Getting a good score by luck | 1,000 random neurons were scored the same way as a baseline. |
-| Results that cannot be repeated | Fixed random seed, identical data on every run (checked with file hashes), no hidden error handling. |
+| A neuron that only reacts to a word                | Near-miss controls put the keyword in names, strings and comments.                                                      |
+| Getting a good score by luck                       | 1,000 random neurons were scored the same way as a baseline.                                                            |
+| Results that cannot be repeated                    | Fixed random seed, identical data on every run (checked with file hashes), no hidden error handling.                    |
 
 **The scores**
 
@@ -78,10 +78,10 @@ On unseen test code, one neuron per code structure reached MSR between 0.96 and 
 
 **Switching them off breaks the right thing (question 2)**
 
-| Model | Drop in chance of the target keyword | Shift on near-miss code | Specificity |
-|---|---|---|---|
-| Gemma 4 12B | 54.71% | under 1.03% | 54.27× |
-| Gemma 4 31B | 57.10% | under 1.03% | 59.89× |
+| Model       | Drop in chance of the target keyword | Shift on near-miss code | Specificity |
+| ----------- | ------------------------------------ | ----------------------- | ----------- |
+| Gemma 4 12B | 54.71%                               | under 1.03%             | 54.27×      |
+| Gemma 4 31B | 57.10%                               | under 1.03%             | 59.89×      |
 
 **It holds at larger scale (question 3)**
 

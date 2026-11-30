@@ -8,13 +8,13 @@ category: research
 
 ## At a glance
 
-| | |
-|---|---|
-| **Role** | Sole researcher and engineer: survey, interventions, deployment |
-| **When** | July 2026 – August 2026 |
-| **Funding** | Self-funded independent research pilot |
-| **Question** | Are music streaming apps flattening geo-cultural taste and artistic expression? |
-| **Code** | [for-the-kulture](https://github.com/baddest-cmd/for-the-kulture) · [kulture-rwm](https://github.com/baddest-cmd/kulture-rwm) |
+|              |                                                                                                                               |
+| ------------ | ----------------------------------------------------------------------------------------------------------------------------- |
+| **Role**     | Sole researcher and engineer: survey, interventions, deployment                                                               |
+| **When**     | July 2026 – August 2026                                                                                                       |
+| **Funding**  | Self-funded independent research pilot                                                                                        |
+| **Question** | Are music streaming apps flattening geo-cultural taste and artistic expression?                                               |
+| **Code**     | [for-the-kulture](https://github.com/baddest-cmd/for-the-kulture) · [kulture-rwm](https://github.com/baddest-cmd/kulture-rwm) |
 
 **Key results**
 
@@ -51,13 +51,13 @@ I ran the project alone, from the first survey to a deployed prototype:
 
 ## 3. Method
 
-| Step | What I did | Why |
-|---|---|---|
-| 1 | **Survey (N = 152)** | To learn how fans actually find local music, and where the platforms fail them. |
-| 2 | **Paradigm A: SCRUF-D committee** | A committee of 3 agents that balances engagement against representation. It works after the model has scored (post-processing). |
-| 3 | **Paradigm B: Spherical representation alignment** | A two-tower neural network in JAX/Flax. It places embeddings on the surface of a sphere so that popular items cannot win just by having larger vector magnitudes. It works inside the model (in-processing). |
-| 4 | **Production integration** | Link the interventions to the open-source `tidal-algorithmic-mixes` pipeline, which uses SASRec sequence transformers with PySpark filtering and clustering. |
-| 5 | **Simulation workspace** | `kulture-rwm` is set up to simulate long-running listener feedback loops, so interventions can be tested over time and not only on a static snapshot. |
+| Step | What I did                                         | Why                                                                                                                                                                                                          |
+| ---- | -------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| 1    | **Survey (N = 152)**                               | To learn how fans actually find local music, and where the platforms fail them.                                                                                                                              |
+| 2    | **Paradigm A: SCRUF-D committee**                  | A committee of 3 agents that balances engagement against representation. It works after the model has scored (post-processing).                                                                              |
+| 3    | **Paradigm B: Spherical representation alignment** | A two-tower neural network in JAX/Flax. It places embeddings on the surface of a sphere so that popular items cannot win just by having larger vector magnitudes. It works inside the model (in-processing). |
+| 4    | **Production integration**                         | Link the interventions to the open-source `tidal-algorithmic-mixes` pipeline, which uses SASRec sequence transformers with PySpark filtering and clustering.                                                 |
+| 5    | **Simulation workspace**                           | `kulture-rwm` is set up to simulate long-running listener feedback loops, so interventions can be tested over time and not only on a static snapshot.                                                        |
 
 ## 4. Result
 

@@ -8,13 +8,13 @@ category: work
 
 ## At a glance
 
-| | |
-|---|---|
-| **Role** | Lead researcher: discovery, prototype testing, A/B test, handoff |
-| **Organisation** | Toptal, 2022 – 2024 |
-| **Team** | Client squad designer, client squad product manager, growth product manager, engineering |
-| **Methods** | User interviews, thematic analysis, usability testing, live A/B test |
-| **Result** | **$2 million in annualised value**, proven in live A/B tests before production handoff |
+|                  |                                                                                          |
+| ---------------- | ---------------------------------------------------------------------------------------- |
+| **Role**         | Lead researcher: discovery, prototype testing, A/B test, handoff                         |
+| **Organisation** | Toptal, 2022 – 2024                                                                      |
+| **Team**         | Client squad designer, client squad product manager, growth product manager, engineering |
+| **Methods**      | User interviews, thematic analysis, usability testing, live A/B test                     |
+| **Result**       | **$2 million in annualised value**, proven in live A/B tests before production handoff   |
 
 ---
 
@@ -39,15 +39,14 @@ I helped the team align the recommendation target with business and client value
 
 I treated this as an evidence problem. Each step was designed to remove a wrong explanation before the next one began.
 
-| Step | Method | What it told us |
-|---|---|---|
-| 1 | **User interviews** | The context around the drop-off: what outside factors shaped client decisions |
-| 2 | **Thematic analysis** | Fast, repeatable patterns in client feedback, so the prototype could change as we learned |
-| 3 | **Usability testing** | Problems found early in the design, before they became expensive to fix |
-| 4 | **Live A/B test** | Which version clients actually preferred, measured on real behaviour, not opinions |
+| Step | Method                | What it told us                                                                           |
+| ---- | --------------------- | ----------------------------------------------------------------------------------------- |
+| 1    | **User interviews**   | The context around the drop-off: what outside factors shaped client decisions             |
+| 2    | **Thematic analysis** | Fast, repeatable patterns in client feedback, so the prototype could change as we learned |
+| 3    | **Usability testing** | Problems found early in the design, before they became expensive to fix                   |
+| 4    | **Live A/B test**     | Which version clients actually preferred, measured on real behaviour, not opinions        |
 
-The system predicted with talent in the pool was a good match for the client based on previous input like rate, skills and timezone. This was previousely done by  a sales rep on a call. 
-
+The system predicted with talent in the pool was a good match for the client based on previous input like rate, skills and timezone. This was previousely done by a sales rep on a call.
 
 ## 4. Result
 
@@ -66,7 +65,6 @@ Business impact:
 - Faster time-to-hire
 - Positive effect on revenue growth
 - Higher client satisfaction
-
 
 ## 5. What I learned
 
