@@ -58,7 +58,7 @@ nav_order: 2
 
 **2022 – 2024**
 
-- Led discovery research and piloted the AI Call Assistant with product and engineering teams before handoff to production, where it reached an 80%+ adoption rate across the company. [Read the full case study](#)
+- Led discovery research and piloted the AI Call Assistant with product and engineering teams before handoff to production, where it reached an 80%+ adoption rate across the company. [Read the full case study]({{ '/projects/ai-call-assistant/' | relative_url }})
 - Led discovery research and pilot testing for the Talent Availability recommendation engine, proving $2 million in annualised value during live A/B tests before production handoff.
 - Partnered with product and engineering teams through discovery and pilot stages to prepare machine learning prototypes for production integration.
 - Partnered with the UX research team to fuse behavioural science with machine learning research.
