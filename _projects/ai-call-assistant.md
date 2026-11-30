@@ -154,3 +154,5 @@ The MVP used an LLM through the OpenAI API to turn calls, emails and documents i
 - Applying LLM APIs to a real business workflow
 - Testing model output with real users
 - Working with design, product and engineering from first question to production handoff
+
+[Back to all projects]({{ '/projects/' | relative_url }})
