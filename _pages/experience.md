@@ -2,8 +2,7 @@
 layout: page
 title: experience
 permalink: /experience/
-description: Research and engineering roles, newest first.
-nav: false
+nav: true
 nav_order: 2
 ---
 
