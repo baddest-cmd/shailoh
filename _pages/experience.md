@@ -3,11 +3,10 @@ layout: page
 title: experience
 permalink: /experience/
 description: Research and engineering roles, newest first.
-nav: true
+nav: false
 nav_order: 2
 ---
 
-Newest first. Every role uses the same format: **title, organisation, dates**, then what I did.
 
 ---
 
